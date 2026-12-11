@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brayden Black</title>
-<meta name="claude:search" content="A personal website for a mindset coach, speaker and podcast host: a stage photo, a keynote photo, his story, coaching and keynote offers, a wall of client testimonials, and a weekly newsletter signup. It opens on a full-width sunset headshot with the name and calls to action over it, on a clean white page with grey bands and green buttons, like a coach's or speaker's landing page.">
+<meta name="claude:search" content="A personal website for a mindset coach, speaker and podcast host: a keynote photo, his story, coaching and keynote offers, a wall of client testimonials, and a weekly newsletter signup. It opens on a full-width sunset headshot with the name and calls to action over it, on a clean white page with grey bands and green buttons, like a coach's or speaker's landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -46,7 +46,7 @@ nav a:hover{opacity:1}
 nav .btn{min-height:40px;padding:0 16px;font-size:15px;opacity:1}
 /* hero */
 .hero{position:relative;color:#fff;overflow:hidden;background:#0b2638;min-height:min(82svh,760px);display:grid;align-items:end}
-.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,38,56,0) 35%,rgba(11,38,56,.55) 62%,rgba(11,38,56,.88) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;text-align:center;padding:clamp(180px,30vw,320px) max(5vw,16px) clamp(40px,6vw,72px)}
 .hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:800;margin:0 auto;text-shadow:0 2px 24px rgba(0,0,0,.35)}
@@ -58,7 +58,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px;opacity:1}
 .facts b{display:block;font:800 clamp(26px,3vw,34px)/1.1 Raleway,sans-serif;color:#ffb39f}
 .facts span{font-size:15px;color:#c9d8e3}
 /* story */
-.story .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.story .wrap{max-width:820px}
 .portrait{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(160deg,#1d4a6c,#123a5a 55%,#e98a6a);display:grid;place-items:center;color:#fff;position:sticky;top:96px;overflow:hidden}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
 .story h2{margin-bottom:22px}
@@ -87,7 +87,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px;opacity:1}
 .topics{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px;align-items:center}
 .topics b{width:100%;font-size:15px}
 .topics span{background:var(--sky);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
-.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
 .more>div{border-top:3px solid var(--coral);padding-top:16px}
 .more h3{font-size:19px;margin-bottom:6px}
 .more p{color:var(--soft);font-size:15.5px;margin:0 0 6px}
@@ -136,7 +136,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 @media(max-width:860px){.story .wrap,.news .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.portrait{position:relative;top:0;max-width:420px;aspect-ratio:4/5}.work .grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav a:not(.btn){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-@media(max-width:600px){.heroimg{object-position:50% 20%}.hero{min-height:620px}}
+@media(max-width:600px){.heroimg{object-position:50% 0%}.hero{min-height:620px}}
 
 /* clean white restyle */
 header.top{background:#fff;color:#111;border-bottom:1px solid #e6e6e6}
@@ -151,7 +151,7 @@ nav a:hover{color:var(--green)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.dark{background:var(--green);color:#fff}}
 .btn.light{background:#fff;color:#111}
 .hero{background:#222}
-.hero::after{background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.45) 62%,rgba(0,0,0,.75) 100%)}
+.hero::after{background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 75%,rgba(0,0,0,.75) 100%)}
 .hero h1{font-family:Raleway,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
 .hero .lede{font-family:Raleway,sans-serif;font-weight:700}
 h2{font-family:Raleway,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;text-align:center}
@@ -203,7 +203,6 @@ footer{background:#111;color:#bbb}
     <h1>Brayden Black</h1>
     <p class="lede">I help you quiet anxiety, build real confidence and break free from the limiting beliefs holding you back.</p>
     <div class="ctas">
-      <a class="btn light" href="#newsletter">Join Steady Sundays</a>
       <a class="btn ghost" href="#work">Work with me</a>
     </div>
   </div>
@@ -216,7 +215,6 @@ footer{background:#111;color:#bbb}
 </div></section>
 
 <section class="band story" id="story"><div class="wrap">
-  <div class="portrait"><img src="brayden-speaking.jpg" alt="Brayden Black speaking on stage with a microphone" width="666" height="1003"></div>
   <div>
     <h2>For years, I lived with extreme anxiety.</h2>
     <p>I struggled with my mental health, my confidence and my self-esteem, and I didn't know how to get out. Then a friend suggested I take a coaching class, and it changed the direction of my life.</p>
@@ -234,11 +232,7 @@ footer{background:#111;color:#bbb}
     <article class="offer">
       <div class="tag">Work with me one-on-one</div>
       <h3>1:1 coaching</h3>
-      <p>Private coaching to quiet anxiety, build real confidence and break free from the limiting beliefs holding you back. I teach you the same skills and tools that set me free.</p>
-      <ul>
-        <li><strong>60-day program:</strong> a focused stretch to create lasting change</li>
-        <li><strong>Ongoing monthly coaching:</strong> keep growing with support as you go</li>
-      </ul>
+      <p>Private coaching to help you rewire your brain to remove the anxiety, overthinking &amp; build extreme confidence. I teach you the same skills and tools that set me free.</p>
       <a class="btn dark" href="#contact">Ask about coaching</a>
     </article>
     <article class="offer">
@@ -254,7 +248,6 @@ footer{background:#111;color:#bbb}
   <div class="more">
     <div><h3>Steady Sundays</h3><p>A free 3-minute weekly letter with one idea, one thing to try, and one question to sit with.</p><a href="#newsletter">Get it free</a></div>
     <div><h3>The Brayden Black Podcast</h3><p>Conversations and tools for quieting anxiety, building confidence and breaking old patterns.</p></div>
-    <div><h3>Coming soon: my book on anxiety</h3><p>Join Steady Sundays to hear first when it's out.</p></div>
   </div>
   <blockquote class="motto">"Confidence doesn't mean that everyone will like me. It means that I'll be great even if they don't."</blockquote>
 </div></section>
@@ -263,6 +256,17 @@ footer{background:#111;color:#bbb}
   <h2>Real people. Real transformation.</h2>
   <p class="intro">In their own words, from clients and parents I've had the privilege of coaching.</p>
   <div class="wall" id="wall"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk.</h2>
+    <p>To book me to speak or to work together, email me or send me a message on Instagram. I'll get back to you.</p>
+  </div>
+  <div class="links">
+    <a href="mailto:braydenlblack@gmail.com">Email <small>braydenlblack@gmail.com</small></a>
+    <a href="https://www.instagram.com/_brayden.black/">Instagram <small>@_brayden.black</small></a>
+  </div>
 </div></section>
 
 <section class="band news" id="newsletter">
@@ -287,17 +291,6 @@ footer{background:#111;color:#bbb}
   </div>
 </section>
 
-<section class="band contact" id="contact"><div class="wrap">
-  <div>
-    <h2>Let's talk.</h2>
-    <p>To book me to speak or to work together, email me or send me a message on Instagram. I'll get back to you.</p>
-  </div>
-  <div class="links">
-    <a href="mailto:braydenlblack@gmail.com">Email <small>braydenlblack@gmail.com</small></a>
-    <a href="https://www.instagram.com/_brayden.black/">Instagram <small>@_brayden.black</small></a>
-  </div>
-</div></section>
-
 <footer><div class="wrap"><span>© 2026 Brayden Black</span><span>braydenblackcoaching.com</span></div></footer>
 
 <script>
@@ -309,8 +302,8 @@ const Q=[
  {t:"I have tried different kinds of therapy throughout my life and being coached by Brayden was a complete breath of fresh air. I felt like I was talking to a true friend. He challenged me to confront my limiting mindset and the negative thoughts fueling my struggles, and I was able to create a new, healthier mindset that let me break free.",n:"Phoebe R."},
  {t:"Brayden worked with our teenage son at a time that he was really needing to break down some walls and find some confidence. Brayden was able to relate to him and build a rapport immediately, and our son genuinely looked forward to their meetings. He is more able to talk about his emotions and feelings and work through things that come up. Super thankful for the impact he had on our son at such a pivotal time of life.",n:"Parent of a teen client"},
  {t:"Brayden is the master of empowerment. He helps people to realize their own freedom to intentionally choose and shape their own everyday internal experience. Every exercise he offers produces powerful opportunities for progress!",n:"Noah C.",hl:1},
- {t:"BRAYDEN IS THE BEST!!! When we started our calls I felt confused about where my life was going and why I was feeling so down. Brayden taught me techniques I could use throughout my day to think more positively. I've become happier, more spiritual, and physically and mentally stronger. Most importantly, I feel like myself again!",n:"1:1 coaching client"},
- {t:"I started therapy when I was just 10 years old. After nearly 12 years, I decided to close that chapter and give life coaching a chance. Little did I know how much eight weeks could change my life. Brayden helped me make more progress in the way I viewed myself than I ever imagined possible. I walked into coaching not knowing who I was or how to love myself. I walked away realizing that I never had to earn my worth. It was something I had all along.",n:"8-week coaching client",hl:1},
+ {t:"BRAYDEN IS THE BEST!!! When we started our calls I felt confused about where my life was going and why I was feeling so down. Brayden taught me techniques I could use throughout my day to think more positively. I've become happier, more spiritual, and physically and mentally stronger. Most importantly, I feel like myself again!",n:"Coaching client"},
+ {t:"I started therapy when I was just 10 years old. After nearly 12 years, I decided to close that chapter and give life coaching a chance. Little did I know how much eight weeks could change my life. Brayden helped me make more progress in the way I viewed myself than I ever imagined possible. I walked into coaching not knowing who I was or how to love myself. I walked away realizing that I never had to earn my worth. It was something I had all along.",n:"Coaching client",hl:1},
  {t:"Before I started working with Brayden, I was a very anxious, stressed, worried, and overwhelmed person. I had tried therapy in the past, but it never really worked for me. With Brayden, it was different. He helped me understand my struggles and actually gave me ways to overcome them. I've gone from feeling like my anxiety and stress were an 8 out of 10 to around a 3.",n:"Coaching client"},
  {t:"When I first started out, I was at one of my lowest points. But as I started talking and doing what Brayden asked me, I started to become happier and happier and a better person altogether. Now I'm very happy with who I am and how I've turned out.",n:"Coaching client"},
  {t:"Meeting with Brayden was easy, comfortable and constructive right off the bat. I could tell that he truly cared to get to know me. He didn't just help me during our sessions, he helped me build the know-how and confidence to overcome challenges outside them.",n:"Coaching client"},
