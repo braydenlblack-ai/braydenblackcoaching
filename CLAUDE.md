@@ -1,10 +1,12 @@
 # braydenblackcoaching.com — Steady Sundays signup site
 
 ## What this is
-A one-page signup site for Brayden Black's weekly newsletter, **Steady Sundays** (anxiety, confidence, relationships; sent every Sunday). Brayden is a coach and host of The Brayden Black Podcast. The page's only job is collecting email signups.
+Brayden Black's personal website: bio and story, 1:1 coaching and keynote speaking, client testimonials, and the signup for his weekly newsletter, **Steady Sundays** (anxiety, confidence, relationships; sent every Sunday). Brayden is a Brain Coach, speaker, and host of The Brayden Black Podcast. The site speaks to a general audience (not just teens). Contact email: braydenlblack@gmail.com.
 
-- `index.html`: the whole page (static, no build step). Off-white editorial look: letter-spaced "BRAYDEN BLACK" wordmark (Jost), serif body (Newsreader), white signup card, circular headshot in the About section.
-- `brayden.jpg`: headshot, already cropped square (shown as a circle via CSS).
+- `index.html`: the whole page (static, no build step). Full-width headshot hero (`brayden-headshot.jpg`, name + calls to action centred over it, styled after ashleighdilello.com), clean white page with light grey bands, near-black text and deep green pill buttons (palette inspired by ashleighdilello.com), Raleway + Inter fonts. Testimonials live in the `Q` array in the script at the bottom.
+- `brayden-speaking.jpg`: stage photo from his speaker one-pager (removed from the page at his request; file kept).
+- `brayden-keynote.jpg`: wide photo of him giving a keynote in a school gym, top of the coaching/speaking section.
+- `brayden.jpg`: older square headshot (not used by the current page).
 - `api/subscribe.js`: Vercel serverless function. Creates the subscriber in Kit (API v4, `X-Kit-Api-Key` header), then adds them to the Kit form so the form's confirmation email goes out. Has a honeypot field (`company`) for bots.
 - The front-end only calls `/api/subscribe` on `braydenblackcoaching.com` or `*.vercel.app`. Anywhere else (local preview) it fakes success.
 
