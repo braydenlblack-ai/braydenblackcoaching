@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brayden Black</title>
-<meta name="claude:search" content="A personal website for a youth speaker and mindset coach: a stage photo, a keynote photo, his story, coaching and keynote offers, a wall of client testimonials, and a weekly newsletter signup. It opens on an illustrated mountain sunrise in deep lake blue and coral, like a coach's or speaker's landing page.">
+<meta name="claude:search" content="A personal website for a mindset coach, speaker and podcast host: a stage photo, a keynote photo, his story, coaching and keynote offers, a wall of client testimonials, and a weekly newsletter signup. It opens on an illustrated mountain sunrise in deep lake blue and coral, like a coach's or speaker's landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -82,6 +82,16 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px;opacity:1}
 .stages{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
 .stages b{font-size:15px;margin-right:6px}
 .stages span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px;align-items:center}
+.topics b{width:100%;font-size:15px}
+.topics span{background:var(--sky);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+.more>div{border-top:3px solid var(--coral);padding-top:16px}
+.more h3{font-size:19px;margin-bottom:6px}
+.more p{color:var(--soft);font-size:15.5px;margin:0 0 6px}
+.more a{color:var(--coral-ink);font-weight:600}
+.motto{margin:48px auto 0;max-width:30em;text-align:center;font:700 clamp(22px,2.8vw,30px)/1.3 Sora,sans-serif;text-wrap:balance}
+@media(max-width:860px){.more{grid-template-columns:minmax(0,1fr)}}
 /* testimonials */
 .results h2{max-width:18ch}
 .results .intro{color:var(--soft);max-width:52ch;margin-top:12px}
@@ -132,7 +142,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <header class="top"><div class="wrap">
   <a class="logo" href="#top">Brayden Black</a>
   <nav aria-label="Main">
-    <a href="#story">About</a><a href="#work">Coaching &amp; speaking</a><a href="#results">Results</a>
+    <a href="#story">About</a><a href="#work">Work with me</a><a href="#results">Results</a>
     <a class="btn solid" href="#newsletter">Get Steady Sundays</a>
   </nav>
 </div></header>
@@ -140,7 +150,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <section class="hero" id="top">
   <div class="wrap">
     <h1>You were born for more than overthinking.</h1>
-    <p class="lede">I'm Brayden, a brain coach and youth speaker. I help teens and young adults rewire the anxiety, overthinking and self-doubt that keep them stuck, and build real, lasting confidence.</p>
+    <p class="lede">I'm Brayden, a Brain Coach, speaker and podcast host. I help people quiet anxiety, build real confidence and break free from the limiting beliefs holding them back.</p>
     <div class="ctas">
       <a class="btn solid" href="#newsletter">Join the free newsletter</a>
       <a class="btn ghost" href="#work">Work with me</a>
@@ -165,52 +175,53 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 </section>
 
 <section class="facts" aria-label="At a glance"><div class="wrap">
-  <div><b>116K</b><span>people following along on Instagram</span></div>
-  <div><b>Hundreds</b><span>of teens coached 1:1, in groups, at camps and retreats</span></div>
-  <div><b>Since 2023</b><span>mentoring and speaking at FSY, HXP, BYU and more</span></div>
+  <div><b>150,000+</b><span>combined followers across my channels</span></div>
+  <div><b>Thousands</b><span>of people coached and spoken to</span></div>
+  <div><b>Millions</b><span>reached around the world through my content and podcast</span></div>
 </div></section>
 
 <section class="band story" id="story"><div class="wrap">
   <div class="portrait"><img src="brayden-speaking.jpg" alt="Brayden Black speaking on stage with a microphone" width="666" height="1003"></div>
   <div>
-    <h2>I know what stuck feels like, because I lived it.</h2>
-    <p>For years, anxiety, comparison, insecurity and self-judgment shaped how I saw myself and my future. I struggled with confidence, with identity, and with believing that a good life was really possible for me.</p>
-    <p>Everything shifted when a few close friends challenged me to write down my strengths. It was a simple exercise, but it gave me a new lens for seeing my worth. That list became the beginning of my calling.</p>
-    <p class="pull">"I know what it feels like to sit in a room feeling depleted, anxious and afraid of making the wrong move. That's why this work matters to me."</p>
-    <p>From there I took courses, became a coach, and started helping others. Not by handing out advice, but by helping people see their thoughts and circumstances differently: the beliefs shaping their relationships, the patterns keeping them stuck, and the deeper questions of identity driving their decisions.</p>
-    <p>Today I'm a BYU student, the founder of The Narrative Effect, a trip leader for the humanitarian organization HXP, and Experience Design and Coaching Director for the nonprofit #ShareJesus, and host of The Brayden Black Podcast. Faith isn't an accessory in my life. It's the anchor of who I am and the work I do, and one question guides it: <strong>does this help someone become a better version of themselves?</strong></p>
+    <h2>For years, I lived with extreme anxiety.</h2>
+    <p>I struggled with my mental health, my confidence and my self-esteem, and I didn't know how to get out. Then a friend suggested I take a coaching class, and it changed the direction of my life.</p>
+    <p>That class led me to hire coaches and mentors of my own and keep learning. Along the way I found the methods that helped me break free. I discovered something I now build all my work around:</p>
+    <p class="pull">Anxiety isn't the enemy. It's an alarm. Once you learn to answer it instead of running from it, confidence and better relationships start to follow.</p>
+    <p>Today I'm a Brain Coach, speaker, and host of The Brayden Black Podcast. In my last three years as a coach, I've worked with and spoken to thousands of people. I've helped them quiet anxiety, build confidence and break free from the limiting beliefs holding them back. With 150,000+ combined followers and my podcast, my message has reached millions of people around the world.</p>
+    <p>Whether I'm coaching a client one-on-one, speaking to a room of students or athletes, recording an episode or writing my Sunday letter, my mission stays the same: <strong>to teach people the same skills and tools that set me free, so they can find relief and freedom too.</strong></p>
   </div>
 </div></section>
 
 <section class="band work" id="work"><div class="wrap">
-  <h2>Two ways to work with me</h2>
-  <figure class="stage"><img src="brayden-keynote.jpg" alt="Brayden speaking to a packed school gym of students" width="1600" height="1067" loading="lazy"><figcaption>Keynote to a full gym of students</figcaption></figure>
+  <h2>What I offer</h2>
+  <figure class="stage"><img src="brayden-keynote.jpg" alt="Brayden speaking to a packed school gym" width="1600" height="1067" loading="lazy"><figcaption>Keynote to a full gym</figcaption></figure>
   <div class="grid">
     <article class="offer">
-      <div class="tag">For teens, young adults and parents</div>
+      <div class="tag">Work with me one-on-one</div>
       <h3>1:1 coaching</h3>
-      <p>Private sessions for anyone ready to stop letting fear, overthinking or old stories run their life. We work on what's actually going on, at the root.</p>
+      <p>Private coaching to quiet anxiety, build real confidence and break free from the limiting beliefs holding you back. I teach you the same skills and tools that set me free.</p>
       <ul>
-        <li>Calm anxiety and break the overthinking loop</li>
-        <li>Build confidence on identity, not performance or comparison</li>
-        <li>Untangle relationship questions and communicate better</li>
-        <li>Rebuild faith and direction when things feel uncertain</li>
+        <li><strong>60-day program:</strong> a focused stretch to create lasting change</li>
+        <li><strong>Ongoing monthly coaching:</strong> keep growing with support as you go</li>
       </ul>
-      <a class="btn dark" href="https://www.instagram.com/_brayden.black/">DM "BREAK" for a free call</a>
+      <a class="btn dark" href="#contact">Ask about coaching</a>
     </article>
     <article class="offer">
-      <div class="tag">For schools, conferences and youth events</div>
-      <h3>Keynote speaking</h3>
-      <div class="talks">
-        <div class="talk"><h4>Born For More</h4><p>A high-energy keynote that helps students reconnect with the fearless vision they had as kids, cutting through apathy and absenteeism by giving them a reason to care. They leave with a concrete first step to take that same day.</p></div>
-        <div class="talk"><h4>The Story You Tell Yourself</h4><p>Honest, practical tools for anxiety, confidence and connection. Students leave with a repeatable framework for anxiety in the moment and the ability to recognize and rewire negative self-talk.</p></div>
+      <div class="tag">For schools, teams and organizations</div>
+      <h3>Keynotes and talks</h3>
+      <p>Honest, high-energy talks with practical tools people can use the same day, tailored to your audience.</p>
+      <div class="topics"><b>I speak on</b>
+        <span>Anxiety</span><span>Confidence &amp; self-esteem</span><span>High-level performance</span><span>Happiness &amp; success</span><span>Becoming your own best friend</span><span>Social media</span><span>Addiction &amp; pattern breaking</span>
       </div>
       <a class="btn dark" href="#contact">Book Brayden to speak</a>
     </article>
   </div>
-  <div class="stages"><b>Recent stages</b>
-    <span>FSY Conference 2024</span><span>HXP Conference 2025</span><span>HXP Become Program Kickoff</span><span>HXP Humanitarian Youth Trips</span><span>BYU Sorensen Center Leadership Seminar</span><span>The Gathering 2025</span>
+  <div class="more">
+    <div><h3>Steady Sundays</h3><p>A free 3-minute weekly letter with one idea, one thing to try, and one question to sit with.</p><a href="#newsletter">Get it free</a></div>
+    <div><h3>The Brayden Black Podcast</h3><p>Conversations and tools for quieting anxiety, building confidence and breaking old patterns.</p></div>
+    <div><h3>Coming soon: my book on anxiety</h3><p>Join Steady Sundays to hear first when it's out.</p></div>
   </div>
+  <blockquote class="motto">"Confidence doesn't mean that everyone will like me. It means that I'll be great even if they don't."</blockquote>
 </div></section>
 
 <section class="band results" id="results"><div class="wrap">
@@ -244,15 +255,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <section class="band contact" id="contact"><div class="wrap">
   <div>
     <h2>Let's talk.</h2>
-    <p>Booking a keynote, asking about coaching for yourself or your teen, or just want to say hi? Reach out and I'll get back to you.</p>
+    <p>To book me to speak or to work together, email me or send me a message on Instagram. I'll get back to you.</p>
   </div>
   <div class="links">
-    <a href="mailto:thenarrativeeffect@gmail.com">Email <small>thenarrativeeffect@gmail.com</small></a>
+    <a href="mailto:braydenlblack@gmail.com">Email <small>braydenlblack@gmail.com</small></a>
     <a href="https://www.instagram.com/_brayden.black/">Instagram <small>@_brayden.black</small></a>
   </div>
 </div></section>
 
-<footer><div class="wrap"><span>© 2026 Brayden Black · The Narrative Effect</span><span>braydenblackcoaching.com</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Brayden Black</span><span>braydenblackcoaching.com</span></div></footer>
 
 <script>
 {
