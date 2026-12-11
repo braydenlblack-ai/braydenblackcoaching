@@ -3,7 +3,7 @@
 ## What this is
 Brayden Black's personal website: bio and story, 1:1 coaching and keynote speaking, client testimonials, and the signup for his weekly newsletter, **Steady Sundays** (anxiety, confidence, relationships; sent every Sunday). Brayden is a Brain Coach, speaker, and host of The Brayden Black Podcast. The site speaks to a general audience (not just teens). Contact email: braydenlblack@gmail.com.
 
-- `index.html`: the whole page (static, no build step). Sunrise-over-mountains hero (lake blue, coral accent), Sora + Inter fonts. Testimonials live in the `Q` array in the script at the bottom.
+- `index.html`: the whole page (static, no build step). Full-width headshot hero (`brayden-headshot.jpg`, name + calls to action centred over it, styled after ashleighdilello.com), lake blue and coral accent, Sora + Inter fonts. Testimonials live in the `Q` array in the script at the bottom.
 - `brayden-speaking.jpg`: stage photo from his speaker one-pager, used in the About section.
 - `brayden-keynote.jpg`: wide photo of him giving a keynote in a school gym, top of the coaching/speaking section.
 - `brayden.jpg`: older square headshot (not used by the current page).
