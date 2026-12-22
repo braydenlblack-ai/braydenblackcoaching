@@ -66,17 +66,14 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px;opacity:1}
 .story p{color:var(--ink);max-width:62ch}
 /* work */
 .work{background:var(--sky)}
-.work .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
 .stage{margin:32px 0 0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:21/9;background:#123a5a}
 .stage img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block}
 .stage figcaption{position:absolute;left:16px;bottom:14px;background:rgba(11,38,56,.82);color:#fff;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px}
 @media(max-width:600px){.stage{aspect-ratio:4/3}}
 .offer{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column}
-.offer .tag{font-size:14px;font-weight:600;color:var(--coral-ink);margin-bottom:8px}
-.offer h3{font-size:26px;margin-bottom:12px}
-.offer ul{padding-left:20px;margin:0 0 20px}
-.offer li{margin-bottom:6px}
-.offer .btn{margin-top:auto;align-self:flex-start}
+.work .offer{margin-top:28px}
+.offer .ask{font-weight:600}
+.offer .links{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .talks{display:grid;gap:16px;margin:4px 0 20px}
 .talk{border-top:1px solid var(--line);padding-top:14px}
 .talk h4{font:700 18px Raleway,sans-serif;margin:0 0 4px}
@@ -134,12 +131,12 @@ form.sign.done .field,form.sign.done .btn{display:none}
 /* contact + footer */
 .contact .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:center}
 .contact p{color:var(--soft);font-size:17px;margin-top:12px}
-.contact .links{display:grid;gap:12px}
-.contact .links a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;font-weight:600;background:var(--card)}
-.contact .links a small{font-weight:400;color:var(--soft);overflow-wrap:anywhere;text-align:right}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;font-weight:600;background:var(--card)}
+.links a small{font-weight:400;color:var(--soft);overflow-wrap:anywhere;text-align:right}
 footer{background:var(--deep);color:#b9cad7;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px max(5vw,16px)}
-@media(max-width:860px){.story .wrap,.news .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.portrait{position:relative;top:0;max-width:420px;aspect-ratio:4/5}.work .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.story .wrap,.news .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.portrait{position:relative;top:0;max-width:420px;aspect-ratio:4/5}}
 @media(max-width:600px){nav{gap:4px 14px}nav a{font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media(max-width:600px){.heroimg{object-position:50% 55%}}
@@ -191,15 +188,17 @@ figure.q figcaption::before{content:"| "}
 .news .sun{display:none}
 form.sign{border:1px solid #dddddd;border-radius:6px}
 form.sign input{border-radius:6px}
-.contact .links a{border-radius:6px}
+.links a{border-radius:6px}
 footer{background:#111;color:#bbb}
+/* phones: the menu wraps to two rows, so leave room for the taller header */
+@media(max-width:600px){header.top .wrap{gap:4px 12px;padding-top:10px;padding-bottom:6px}nav{gap:0 14px}nav a{padding:6px 0}html{scroll-padding-top:108px}.hero{height:calc(100svh - 108px)}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="#top">Brayden Black</a>
   <nav aria-label="Main">
-    <a href="#results">Results</a><a href="#story">About</a><a href="#work">Work with me</a>
+    <a href="#results">Results</a><a href="#story">About</a><a href="#coaching">Coaching</a><a href="#speaking">Speaking</a>
     <a href="#newsletter">Steady Sundays</a>
   </nav>
 </div></header>
@@ -210,7 +209,8 @@ footer{background:#111;color:#bbb}
     <h1>Brayden Black</h1>
     <p class="lede">Helping you rewire your brain to remove the anxiety, overthinking &amp; build extreme confidence</p>
     <div class="ctas">
-      <a class="btn ghost" href="#work">Work with me</a>
+      <a class="btn ghost" href="#coaching">Coaching</a>
+      <a class="btn ghost" href="#speaking">Speaking</a>
     </div>
   </div>
 </section>
@@ -240,25 +240,31 @@ footer{background:#111;color:#bbb}
   <a class="btn dark" href="#contact">Apply</a>
 </div></section>
 
-<section class="band work" id="work"><div class="wrap">
-  <h2>What I offer</h2>
+<section class="band work" id="coaching"><div class="wrap">
+  <h2>Coaching</h2>
+  <div class="offer">
+    <p>Private 1:1 coaching to help you rewire your brain to remove the anxiety, overthinking &amp; build extreme confidence. I teach you the same skills and tools that set me free.</p>
+    <p class="ask">For questions about 1:1 coaching, send me an email or message on Instagram for a free consultation call.</p>
+    <div class="links">
+      <a href="mailto:braydenlblack@gmail.com?subject=Coaching">Email <small>braydenlblack@gmail.com</small></a>
+      <a href="https://www.instagram.com/_brayden.black/">Instagram <small>@_brayden.black</small></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band work" id="speaking"><div class="wrap">
+  <h2>Speaking</h2>
   <figure class="stage"><img src="brayden-keynote.jpg" alt="Brayden speaking to a packed school gym" width="1600" height="1067" loading="lazy"></figure>
-  <div class="grid">
-    <article class="offer">
-      <div class="tag">Work with me one-on-one</div>
-      <h3>1:1 coaching</h3>
-      <p>Private coaching to help you rewire your brain to remove the anxiety, overthinking &amp; build extreme confidence. I teach you the same skills and tools that set me free.</p>
-      <a class="btn dark" href="#contact">Ask about coaching</a>
-    </article>
-    <article class="offer">
-      <div class="tag">For schools, teams and organizations</div>
-      <h3>Keynotes and talks</h3>
-      <p>Honest, high-energy talks with practical tools people can use the same day, tailored to your audience.</p>
-      <div class="topics"><b>I speak on</b>
-        <span>Anxiety</span><span>Confidence &amp; self-esteem</span><span>High-level performance</span><span>Happiness &amp; success</span><span>Becoming your own best friend</span><span>Social media</span><span>Addiction &amp; pattern breaking</span>
-      </div>
-      <a class="btn dark" href="#contact">Book Brayden to speak</a>
-    </article>
+  <div class="offer">
+    <p>Honest, high-energy talks for schools, teams and organizations, with practical tools people can use the same day, tailored to your audience.</p>
+    <div class="topics"><b>I speak on</b>
+      <span>Anxiety</span><span>Confidence &amp; self-esteem</span><span>High-level performance</span><span>Happiness &amp; success</span><span>Becoming your own best friend</span><span>Social media</span><span>Addiction &amp; pattern breaking</span>
+    </div>
+    <p class="ask">To book me to speak, email me or send me a message on Instagram. I'll get back to you as soon as I can.</p>
+    <div class="links">
+      <a href="mailto:braydenlblack@gmail.com?subject=Speaking">Email <small>braydenlblack@gmail.com</small></a>
+      <a href="https://www.instagram.com/_brayden.black/">Instagram <small>@_brayden.black</small></a>
+    </div>
   </div>
   <div class="more">
     <div><h3>Steady Sundays</h3><p>A free 3-minute weekly letter with one idea, one thing to try, and one question to sit with.</p><a href="#newsletter">Get it free</a></div>

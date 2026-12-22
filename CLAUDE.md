@@ -5,7 +5,7 @@ Brayden Black's personal website: bio and story, 1:1 coaching and keynote speaki
 
 - `index.html`: the whole page (static, no build step). Full-width headshot hero (`brayden-headshot.jpg`, name + calls to action centred over it, styled after ashleighdilello.com), clean white page with light grey bands, near-black text and deep green pill buttons (palette inspired by ashleighdilello.com), Raleway + Inter fonts. Testimonials live in the `Q` array in the script at the bottom.
 - `brayden-speaking.jpg`: stage photo from his speaker one-pager (removed from the page at his request; file kept).
-- `brayden-keynote.jpg`: wide photo of him giving a keynote in a school gym, top of the coaching/speaking section.
+- `brayden-keynote.jpg`: wide photo of him giving a keynote in a school gym, top of the Speaking section. Coaching and Speaking are separate sections, each with its own menu tab and email/Instagram links.
 - `brayden.jpg`: older square headshot (not used by the current page).
 - `api/subscribe.js`: Vercel serverless function. Creates the subscriber in Kit (API v4, `X-Kit-Api-Key` header), then adds them to the Kit form so the form's confirmation email goes out. Has a honeypot field (`company`) for bots.
 - The front-end only calls `/api/subscribe` on `braydenblackcoaching.com` or `*.vercel.app`. Anywhere else (local preview) it fakes success.
