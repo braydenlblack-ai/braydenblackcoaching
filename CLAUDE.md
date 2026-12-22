@@ -1,7 +1,7 @@
 # braydenblackcoaching.com — Steady Sundays signup site
 
 ## What this is
-Brayden Black's personal website: bio and story, 1:1 coaching and keynote speaking, client testimonials, and the signup for his weekly newsletter, **Steady Sundays** (anxiety, confidence, relationships; sent every Sunday). Brayden is a Brain Coach, speaker, and host of The Brayden Black Podcast. The site speaks to a general audience (not just teens). Contact email: braydenlblack@gmail.com.
+Brayden Black's personal website: bio and story, 1:1 coaching and keynote speaking, client testimonials, and the signup for his weekly newsletter, **Steady Sundays** (anxiety, confidence, relationships; sent every Sunday). Brayden is a Mental Fitness Coach, speaker, and host of The Brayden Black Podcast. The site speaks to a general audience (not just teens). Contact email: braydenlblack@gmail.com.
 
 - `index.html`: the whole page (static, no build step). Full-width headshot hero (`brayden-headshot.jpg`, name + calls to action centred over it, styled after ashleighdilello.com), clean white page with light grey bands, near-black text and deep green pill buttons (palette inspired by ashleighdilello.com), Raleway + Inter fonts. Testimonials live in the `Q` array in the script at the bottom.
 - `brayden-speaking.jpg`: stage photo from his speaker one-pager (removed from the page at his request; file kept).
